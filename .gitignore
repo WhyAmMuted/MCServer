@@ -1,3 +1,5 @@
+# GENERATED .GITIGNORE
+
 # Compiled class file
 *.class
 
@@ -22,3 +24,23 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# END OF GENERATED .GITIGNORE
+
+# Minecraft 
+# Can be restored automaticly by "java -jar arc.jar nogui":
+/.arclight/
+/.fabric/
+/libraries/
+/logs/
+
+#Note foe /world/ - Need save the world locally or on server in anoyher place (for example: /var/MC/world)
+/world/
+/versions/
+
+/*.json
+/*.logs
+/*.logs.gz
+/*.yml
+/eula.txt
+/server.propirties
